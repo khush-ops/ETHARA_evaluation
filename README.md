@@ -100,7 +100,7 @@ A 5-page professional assets specification document covering:
 - [x] `reference_image.png` — Present (PNG format ✓)
 - [x] `instructions.md` — Present (Markdown format ✓)
 - [x] `rubrics.txt` — Present
-- [x] Folder named in `first_last` format — `khushraj_rathod/` ✓
+- [x] Folder named in `first_last` format — `khushraj_singh/` ✓
 - [x] Repository visibility — Public ✓
 
 ---
@@ -131,8 +131,8 @@ Submitted via the Fenrir Project form:
 ## 👤 Author
 
 **Khushraj Singh**
-LLM Post Training Intern
-Fenrir Project Contributor
+|LLM Post Training Intern
+|Fenrir Project Contributor
 
 ---
 
