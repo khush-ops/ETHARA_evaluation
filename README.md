@@ -16,7 +16,7 @@ NexusArena is a dark-themed, responsive gaming platform built around a fictional
 ## 🗂️ Repository Structure
 
 ```
-khushraj_rathod/
+khushraj_singh/
 │
 ├── overview.txt          # Project summary, goals, and tech context
 ├── scope_of_work.txt     # Pages, features, inclusions, exclusions, timeline
@@ -130,9 +130,9 @@ Submitted via the Fenrir Project form:
 
 ## 👤 Author
 
-**Khushraj Rathod**
-B.Tech AI & ML — Guru Tegh Bahadur Institute of Technology (GTBIT)
-Batch 2022–2026 | Fenrir Project Contributor
+**Khushraj Singh**
+LLM Post Training Intern
+Fenrir Project Contributor
 
 ---
 
