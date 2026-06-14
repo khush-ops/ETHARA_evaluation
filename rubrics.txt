@@ -1,0 +1,282 @@
+================================================================
+RUBRICS
+Task Title  : Online Gaming Website — NexusArena
+Task ID     : WD-OGW-001
+Version     : 1.0
+Total Score : 100 Points
+================================================================
+
+SCORING OVERVIEW
+----------------
+Section                              Max Points
+------                               ----------
+1. Completeness & Submission          15
+2. Visual Design & Branding           20
+3. Responsiveness                     15
+4. Code Quality                       15
+5. Functionality & Interactivity      15
+6. Asset Originality & Compliance     10
+7. Folder & Naming Conventions         5
+8. README & Documentation              5
+------                               ----------
+TOTAL                                100
+
+================================================================
+SECTION 1 — COMPLETENESS & SUBMISSION (15 Points)
+================================================================
+
+Criteria                                          Points
+----------------------------------------------------------
+All 8 required HTML pages are present                8
+  (1 point per page: index, lobby, game-detail,
+   register, login, dashboard, leaderboard, 404)
+
+Navigation links correctly connect all pages          4
+
+Footer is present and consistent on all pages         2
+
+No broken internal links or missing file refs         1
+
+----------------------------------------------------------
+SECTION 1 TOTAL                                      15
+----------------------------------------------------------
+
+SCORE GUIDE:
+  13–15 : Excellent — All pages complete, no issues
+  10–12 : Good — Minor omissions or 1–2 broken links
+   7–9  : Average — 1–2 pages missing or navigation issues
+   0–6  : Poor — Multiple pages missing or non-functional
+
+================================================================
+SECTION 2 — VISUAL DESIGN & BRANDING (20 Points)
+================================================================
+
+Criteria                                          Points
+----------------------------------------------------------
+Correct color palette applied site-wide               4
+  (Dark bg, Violet accent, Cyan secondary)
+
+Typography is consistent with instructions            3
+  (Orbitron for headings, Inter or similar for body)
+
+Game cards are visually polished and consistent       3
+
+Hero section is impactful and on-brand                3
+
+Leaderboard podium visual component is creative       2
+
+Dashboard profile card looks professional             2
+
+Overall aesthetic feels cohesive and intentional      3
+
+----------------------------------------------------------
+SECTION 2 TOTAL                                      20
+----------------------------------------------------------
+
+SCORE GUIDE:
+  17–20 : Excellent — Highly polished, professional look
+  13–16 : Good — Solid design with minor inconsistencies
+   9–12 : Average — Functional but generic or inconsistent
+   0–8  : Poor — Off-brand, unpolished, or incomplete
+
+================================================================
+SECTION 3 — RESPONSIVENESS (15 Points)
+================================================================
+
+Criteria                                          Points
+----------------------------------------------------------
+Desktop layout (1280px+) renders correctly            5
+
+Tablet layout (768px–1279px) renders correctly        4
+  - Grid collapses to 2 columns
+  - Sidebar may collapse or hide
+
+Mobile layout (320px–767px) renders correctly         4
+  - Hamburger menu functional
+  - Single-column layout
+  - All buttons/text legible
+
+No horizontal scroll at any breakpoint                2
+
+----------------------------------------------------------
+SECTION 3 TOTAL                                      15
+----------------------------------------------------------
+
+SCORE GUIDE:
+  13–15 : Excellent — Flawless at all 3 breakpoints
+  10–12 : Good — Minor layout issues at 1 breakpoint
+   6–9  : Average — Significant issues on mobile or tablet
+   0–5  : Poor — Not responsive or layout is broken
+
+================================================================
+SECTION 4 — CODE QUALITY (15 Points)
+================================================================
+
+Criteria                                          Points
+----------------------------------------------------------
+Semantic HTML5 elements used throughout               3
+  (header, main, section, article, nav, footer)
+
+CSS variables used for all brand colors               3
+
+No inline styles anywhere in HTML                     2
+
+JavaScript is vanilla (no jQuery), modern ES6+        2
+
+Code is consistently indented (2 or 4 spaces)         2
+
+Section-level comments present in HTML and JS         2
+
+No console errors in browser DevTools                 1
+
+----------------------------------------------------------
+SECTION 4 TOTAL                                      15
+----------------------------------------------------------
+
+SCORE GUIDE:
+  13–15 : Excellent — Clean, professional codebase
+  10–12 : Good — Minor issues; mostly clean
+   6–9  : Average — Functional but messy or inconsistent
+   0–5  : Poor — Inline styles, no structure, errors
+
+================================================================
+SECTION 5 — FUNCTIONALITY & INTERACTIVITY (15 Points)
+================================================================
+
+Criteria                                          Points
+----------------------------------------------------------
+Homepage game carousel scrolls correctly              2
+
+Genre filter bar updates visible content              2
+
+Lobby filter sidebar filters game grid                2
+
+Leaderboard tab switcher changes displayed data       2
+
+Hamburger menu opens and closes on mobile             2
+
+User Dashboard XP bar and stats display correctly     2
+
+404 page "Back to Home" button works                  1
+
+Search bar on Lobby page provides visible feedback    1
+  (e.g., filters in real-time or shows no-results msg)
+
+Notification bell shows badge and opens overlay       1
+
+----------------------------------------------------------
+SECTION 5 TOTAL                                      15
+----------------------------------------------------------
+
+SCORE GUIDE:
+  13–15 : Excellent — All interactions smooth and functional
+  10–12 : Good — Most features work; 1–2 minor issues
+   6–9  : Average — Key features work, some non-functional
+   0–5  : Poor — Most interactive elements are broken
+
+================================================================
+SECTION 6 — ASSET ORIGINALITY & COMPLIANCE (10 Points)
+================================================================
+
+Criteria                                          Points
+----------------------------------------------------------
+All game cover images are original or royalty-free    4
+
+NexusArena logo is an original creation               2
+
+All fictional game titles are unique (not copied      2
+from existing games or franchises)
+
+No real brand names, logos, or IPs appear anywhere    2
+
+----------------------------------------------------------
+SECTION 6 TOTAL                                      10
+----------------------------------------------------------
+
+SCORE GUIDE:
+  9–10 : Excellent — Fully original; no compliance issues
+  7–8  : Good — Mostly original; minor concerns
+  4–6  : Average — Some potentially borrowed elements
+  0–3  : Poor — Copyrighted content detected
+
+NOTE: Any confirmed use of copyrighted IP may result in
+automatic disqualification of the submission.
+
+================================================================
+SECTION 7 — FOLDER & NAMING CONVENTIONS (5 Points)
+================================================================
+
+Criteria                                          Points
+----------------------------------------------------------
+Root folder named correctly (nexusarena/)             1
+
+All HTML files match required names exactly           1
+
+/css/, /js/, /assets/ subfolders present              1
+
+Asset files use lowercase, hyphen-separated names     1
+
+No extra/unnecessary files in root folder             1
+
+----------------------------------------------------------
+SECTION 7 TOTAL                                       5
+----------------------------------------------------------
+
+================================================================
+SECTION 8 — README & DOCUMENTATION (5 Points)
+================================================================
+
+Criteria                                          Points
+----------------------------------------------------------
+README.md is present in root folder                   1
+
+Project description is clear and complete             1
+
+"How to run" instructions are present and accurate    1
+
+List of all pages with filenames is included          1
+
+Asset sources are documented                          1
+
+----------------------------------------------------------
+SECTION 8 TOTAL                                       5
+----------------------------------------------------------
+
+================================================================
+FINAL SCORE SUMMARY
+================================================================
+
+Section                              Max    Earned
+------                               ---    ------
+1. Completeness & Submission          15    ____
+2. Visual Design & Branding           20    ____
+3. Responsiveness                     15    ____
+4. Code Quality                       15    ____
+5. Functionality & Interactivity      15    ____
+6. Asset Originality & Compliance     10    ____
+7. Folder & Naming Conventions         5    ____
+8. README & Documentation              5    ____
+------                               ---    ------
+TOTAL                                100    ____
+
+GRADE SCALE
+-----------
+90–100 : Excellent  — Accepted, Featured
+75–89  : Good       — Accepted
+60–74  : Average    — Accepted with Revision Request
+45–59  : Poor       — Rejected, Revision Required
+0–44   : Fail       — Rejected
+
+================================================================
+REVIEWER NOTES (to be filled during evaluation)
+================================================================
+
+Reviewer Name    : ______________________________
+Review Date      : ______________________________
+Overall Comment  : ______________________________
+______________________________________________
+______________________________________________
+
+================================================================
+END OF RUBRICS — Task WD-OGW-001
+================================================================

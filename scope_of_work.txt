@@ -1,0 +1,140 @@
+================================================================
+SCOPE OF WORK
+Task Title  : Online Gaming Website — NexusArena
+Task ID     : WD-OGW-001
+Version     : 1.0
+Date        : June 2026
+================================================================
+
+1. INCLUDED IN SCOPE
+--------------------
+
+1.1 Website Pages & Screens
+    The seller must design and develop the following pages:
+
+    [A] Landing / Home Page
+        - Hero section with animated banner and CTA buttons
+        - Featured games carousel (min. 6 game cards)
+        - Genre filter bar (Action, Strategy, Puzzle, RPG, Sports)
+        - "Most Played Today" section with live player counts
+        - Footer with links, newsletter signup, and social icons
+
+    [B] Game Lobby Page
+        - Search bar with autocomplete
+        - Game grid/list toggle view
+        - Filter sidebar: genre, rating, player count, new/trending
+        - Game card component: thumbnail, title, genre tag, rating,
+          active players badge
+        - Pagination or infinite scroll
+
+    [C] Game Detail Page
+        - Game banner / cover art display
+        - Game title, description, genre, rating, and play count
+        - "Play Now" and "Add to Wishlist" CTA buttons
+        - Screenshots gallery (min. 3 slots)
+        - Player reviews section (read-only display)
+        - Related games row
+
+    [D] User Registration & Login Pages
+        - Registration form: username, email, password, confirm password
+        - Login form: email + password
+        - "Forgot Password" link
+        - OAuth2 social login placeholders (Google, Discord)
+        - Form validation (client-side)
+
+    [E] User Dashboard / Profile Page
+        - Profile card: avatar, username, level, XP bar
+        - Statistics panel: games played, wins, total hours, rank
+        - Achievements / Badges grid (min. 8 badge slots)
+        - Recent Activity feed (last 10 actions)
+        - Editable profile fields (display name, bio, avatar upload)
+
+    [F] Leaderboard Page
+        - Global leaderboard table: rank, avatar, username, score, wins
+        - Tab switcher: Global / Weekly / By Game
+        - Top-3 podium visual component
+        - Search by username within leaderboard
+        - Pagination (25 entries per page)
+
+    [G] Notification Center (Dropdown/Overlay)
+        - Bell icon in nav with unread count badge
+        - Notification list: icon, message, timestamp, read/unread state
+        - "Mark all as read" action
+        - Links to relevant page from notification
+
+    [H] 404 / Error Page
+        - Custom design consistent with site theme
+        - "Go Home" CTA button
+
+1.2 Navigation & Layout
+    - Sticky top navigation bar with: logo, main nav links,
+      search icon, notification bell, login/profile avatar
+    - Mobile hamburger menu with slide-out drawer
+    - Consistent header and footer across all pages
+
+1.3 UI/UX Design
+    - Dark theme as primary (background: #0D0D14 or similar)
+    - Accent colors: Electric Violet (#7B2FFF) and Cyan (#00E5FF)
+    - Typography: a clean sans-serif pairing (headings + body)
+    - Smooth hover states, transitions, and micro-animations
+    - Consistent spacing system (8px grid)
+    - Accessible contrast ratios (WCAG AA minimum)
+
+1.4 Responsiveness
+    - Desktop: 1280px+
+    - Tablet: 768px – 1279px
+    - Mobile: 320px – 767px
+    - All pages must render correctly at all three breakpoints
+
+1.5 Assets
+    - All images must be original, AI-generated, or royalty-free
+    - Game thumbnails: minimum 6 fictional game cover images
+    - Icons: consistent icon set (e.g., outline style)
+    - Logo: fictional NexusArena logo (provided in assets.pdf)
+
+2. EXCLUDED FROM SCOPE
+----------------------
+    - Actual game engine or playable game logic
+    - Real payment gateway integration
+    - Backend server deployment or hosting setup
+    - Native mobile app (iOS / Android)
+    - Admin panel / CMS
+    - Real-time chat system
+    - Third-party API integrations beyond placeholders
+
+3. ASSUMPTIONS
+--------------
+    - Seller uses only original, royalty-free, or self-created assets
+    - All placeholder data (usernames, scores) is fictional
+    - No real personal data is used anywhere
+    - Frameworks and libraries used must have open-source licenses
+
+4. DELIVERABLES
+---------------
+    Item                  Format          Notes
+    -------               ------          -----
+    Full website source   ZIP / GitHub    All pages included
+    Design mockups        PNG / Figma     Optional but preferred
+    README                .md             Setup and run instructions
+    Asset files           Folder          All images, icons, fonts used
+
+5. TIMELINE (REFERENCE)
+-----------------------
+    Phase 1 – Design Mockups         : Days 1–3
+    Phase 2 – HTML/CSS Structure     : Days 4–7
+    Phase 3 – JavaScript & Logic     : Days 8–11
+    Phase 4 – Testing & Refinement   : Days 12–14
+    Final Submission                 : Day 14
+
+6. ACCEPTANCE CONDITIONS
+------------------------
+    Submission will be accepted only when ALL of the following
+    are satisfied:
+    - All 8 pages listed in Section 1.1 are present and functional
+    - Responsive design verified at all 3 breakpoints
+    - No broken links or console errors
+    - File naming conventions are followed
+    - All assets are original / royalty-free
+    - README clearly describes how to run the project
+
+================================================================

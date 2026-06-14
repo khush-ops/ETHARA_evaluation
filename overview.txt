@@ -1,0 +1,68 @@
+================================================================
+PROJECT OVERVIEW
+Task Title  : Online Gaming Website — NexusArena
+Category    : Web Development
+Task ID     : WD-OGW-001
+Version     : 1.0
+Date        : June 2026
+================================================================
+
+PROJECT SUMMARY
+---------------
+NexusArena is a fictional online gaming platform designed to host
+browser-based multiplayer and single-player games across multiple
+genres. The platform serves casual and competitive gamers by
+providing a unified hub for game discovery, real-time leaderboards,
+user profiles, and social interaction features.
+
+The purpose of this task is to design and develop the complete
+front-end and back-end architecture of the NexusArena web platform,
+including homepage, game lobby, user dashboard, leaderboard pages,
+and a responsive UI framework suitable for both desktop and mobile.
+
+CLIENT CONTEXT
+--------------
+Client (Fictional): NexusArena Interactive Ltd.
+Industry          : Online Entertainment / Gaming
+Target Market     : Age 16–35, global audience
+Primary Language  : English
+Platform          : Web (responsive; desktop-first, mobile-compatible)
+
+GOALS
+-----
+1. Provide a seamless game discovery and launch experience.
+2. Build a robust user account and profile management system.
+3. Implement real-time leaderboards and achievement tracking.
+4. Design a visually engaging, dark-themed UI consistent with
+   modern gaming aesthetics.
+5. Ensure platform performance under high concurrent user loads.
+
+KEY FEATURES
+------------
+- Game Lobby: Browse and filter games by genre, popularity, rating.
+- User Dashboard: Profile card, stats, badges, recent activity.
+- Leaderboard System: Global and game-specific rankings.
+- Live Match Finder: Matchmaking queue UI for multiplayer games.
+- Notification Center: In-app alerts for challenges and updates.
+- Responsive Design: Fluid layout from 320px to 2560px viewports.
+
+TECHNOLOGY STACK (SUGGESTED)
+-----------------------------
+Frontend : HTML5, CSS3, JavaScript (Vanilla + optional React)
+Backend  : Node.js with Express (RESTful API)
+Database : PostgreSQL (user data) + Redis (session/leaderboard cache)
+Hosting  : Cloud-based (fictional: NexCloud VPS)
+Auth     : JWT-based authentication with OAuth2 social login
+
+DELIVERABLE SCOPE
+-----------------
+The seller is expected to deliver a fully functional website
+prototype including all pages listed in the Scope of Work document,
+following the design and functionality specs in the Instructions file
+and meeting all criteria defined in the Rubrics document.
+
+================================================================
+NOTE: NexusArena is an entirely fictional brand created for the
+purposes of this Fenrir project task. All names, assets, and
+content are original and not derived from any existing product.
+================================================================
